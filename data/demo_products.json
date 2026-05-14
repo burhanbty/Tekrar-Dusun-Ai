@@ -1,0 +1,462 @@
+{
+  "metadata": {
+    "project_name": "Tekrar Düşün AI",
+    "version": "mvp_day_1",
+    "language": "tr",
+    "description": "Satın alma öncesi pişmanlık riski analizi için hazırlanmış kontrollü demo ürün veri seti.",
+    "decision_labels": [
+      "ALINABILIR",
+      "TEKRAR_DUSUN",
+      "ALTERNATIF_BAK",
+      "ALMA"
+    ]
+  },
+  "products": [
+    {
+      "id": "laptop_001",
+      "category": "laptop",
+      "title": "GamePro X15 RTX 4060 Gaming Laptop",
+      "brand": "GamePro",
+      "model": "X15-4060-45W",
+      "model_codes": [
+        "X15-4060-45W",
+        "GP-X15-4060"
+      ],
+      "price_try": 32999,
+      "market_average_price_try": 37499,
+      "seller": {
+        "name": "MegaTekno",
+        "rating": 4.1,
+        "return_policy": "14 gün iade",
+        "warranty_type": "İthalatçı garantili"
+      },
+      "description": "GamePro X15, Intel i7 işlemci, 16 GB RAM, 512 GB SSD ve NVIDIA RTX 4060 ekran kartı ile yüksek performans sunar. İnce tasarım, 144Hz ekran ve oyun modu ile güçlü bir deneyim sağlar. Ürün ithalatçı garantilidir.",
+      "technical_specs": {
+        "cpu": "Intel Core i7-12650H",
+        "ram": "16 GB DDR4",
+        "storage": "512 GB SSD",
+        "gpu": "NVIDIA RTX 4060 Laptop GPU",
+        "gpu_tgp_watt": "45W",
+        "screen": "15.6 inch FHD 144Hz",
+        "warranty": "İthalatçı garantili"
+      },
+      "reviews": [
+        "Fiyatına göre iyi ama oyunlarda beklediğim FPS değerlerini alamadım.",
+        "RTX 4060 yazıyor ama performansı internetteki testlerden düşük çıktı.",
+        "Ekran iyi, kasa biraz ısınıyor.",
+        "Günlük kullanımda hızlı ama ağır oyunlarda performans düşüyor.",
+        "Ürün açıklamasında ekran kartı watt değeri dikkat çekmiyor, sonradan fark ettim.",
+        "Kargo hızlıydı ama garanti konusu biraz belirsiz geldi.",
+        "Aynı ekran kartlı başka laptoplardan daha ucuz ama performans farkı var.",
+        "Fan sesi yüksek.",
+        "Tasarım güzel, fiyat uygun.",
+        "Almadan önce GPU watt değerini araştırın."
+      ],
+      "known_hidden_risks": [
+        "RTX 4060 adı geçiyor ama GPU TGP değeri 45W olduğu için performans daha yüksek watt değerli RTX 4060 laptoplardan düşük olabilir.",
+        "İthalatçı garantili olması servis ve garanti deneyiminde risk oluşturabilir.",
+        "Ürün fiyatı cazip görünüyor ancak ucuzluğun sebebi düşük GPU güç limiti olabilir."
+      ],
+      "good_for": [
+        "günlük kullanım",
+        "hafif oyun",
+        "uygun fiyatlı laptop arayan kullanıcı"
+      ],
+      "not_good_for": [
+        "yüksek FPS isteyen oyuncu",
+        "uzun süreli ağır oyun kullanımı",
+        "resmi distribütör garantisi isteyen kullanıcı"
+      ],
+      "demo_expected_output": {
+        "regret_risk_level": "YUKSEK",
+        "regret_score_expected": 78,
+        "decision_expected": "TEKRAR_DUSUN",
+        "main_reason": "Ürün ucuz görünse de ekran kartı watt değeri düşük ve bu performansı ciddi etkileyebilir."
+      },
+      "alternatives": [
+        "laptop_002"
+      ]
+    },
+    {
+      "id": "laptop_002",
+      "category": "laptop",
+      "title": "GamePro X15 RTX 4060 115W Gaming Laptop",
+      "brand": "GamePro",
+      "model": "X15-4060-115W",
+      "model_codes": [
+        "X15-4060-115W",
+        "GP-X15-4060-PRO"
+      ],
+      "price_try": 38999,
+      "market_average_price_try": 39999,
+      "seller": {
+        "name": "TeknoMarket Pro",
+        "rating": 4.7,
+        "return_policy": "14 gün iade",
+        "warranty_type": "Resmi distribütör garantili"
+      },
+      "description": "GamePro X15 Pro, Intel i7 işlemci, 16 GB RAM, 1 TB SSD ve 115W TGP değerine sahip NVIDIA RTX 4060 Laptop GPU ile yüksek performanslı oyun deneyimi sunar. 165Hz ekran ve gelişmiş soğutma sistemi bulunur. Resmi distribütör garantilidir.",
+      "technical_specs": {
+        "cpu": "Intel Core i7-13620H",
+        "ram": "16 GB DDR5",
+        "storage": "1 TB SSD",
+        "gpu": "NVIDIA RTX 4060 Laptop GPU",
+        "gpu_tgp_watt": "115W",
+        "screen": "15.6 inch FHD 165Hz",
+        "warranty": "Resmi distribütör garantili"
+      },
+      "reviews": [
+        "Performansı fiyatına göre çok iyi.",
+        "RTX 4060 performansı beklediğim gibi, watt değeri yüksek olduğu için oyunlarda iyi sonuç veriyor.",
+        "Fan sesi var ama performans modunda normal.",
+        "Ekran akıcı ve renkler güzel.",
+        "Satıcı hızlı gönderdi, garanti belgesi kutudan çıktı.",
+        "Ağır oyunlarda ısınıyor ama FPS iyi.",
+        "Fiyatı biraz yüksek ama düşük watt modellerden daha mantıklı.",
+        "SSD kapasitesi yeterli.",
+        "Kasa kalitesi orta ama performans güçlü.",
+        "Alırken özellikle 115W olduğunu kontrol ettim."
+      ],
+      "known_hidden_risks": [
+        "Fan sesi performans modunda belirgin olabilir.",
+        "Fiyatı düşük watt modellerden daha yüksek olduğu için bütçe hassasiyeti olan kullanıcıya pahalı gelebilir."
+      ],
+      "good_for": [
+        "oyun",
+        "yüksek performans",
+        "uzun süreli kullanım",
+        "resmi garanti isteyen kullanıcı"
+      ],
+      "not_good_for": [
+        "sessiz çalışma isteyen kullanıcı",
+        "çok düşük bütçeli kullanıcı"
+      ],
+      "demo_expected_output": {
+        "regret_risk_level": "DUSUK_ORTA",
+        "regret_score_expected": 34,
+        "decision_expected": "ALINABILIR",
+        "main_reason": "Fiyatı daha yüksek olsa da kritik teknik özellikler açık ve performans beklentisiyle uyumlu."
+      },
+      "alternatives": [
+        "laptop_001"
+      ]
+    },
+    {
+      "id": "tablet_pen_001",
+      "category": "tablet_accessory",
+      "title": "SmartPen S Universal Tablet Kalemi",
+      "brand": "SmartPen",
+      "model": "S-Universal",
+      "model_codes": [
+        "SP-S-UNI",
+        "S-UNIVERSAL-PEN"
+      ],
+      "price_try": 649,
+      "market_average_price_try": 899,
+      "seller": {
+        "name": "AksesuarSepeti",
+        "rating": 4.0,
+        "return_policy": "14 gün iade, ambalaj açılmamış olmalı",
+        "warranty_type": "Satıcı garantili"
+      },
+      "description": "SmartPen S, Samsung, Lenovo, Xiaomi ve birçok Android tablet ile uyumlu evrensel dokunmatik kalemdir. Not alma, çizim ve günlük kullanım için uygundur. Uyumlu modeller cihazdan cihaza değişebilir.",
+      "technical_specs": {
+        "connection": "Bluetooth yok / kapasitif uç",
+        "pressure_sensitivity": "Yok",
+        "palm_rejection": "Belirtilmemiş",
+        "compatible_devices": "Genel Android tabletler",
+        "specific_compatibility": "Model listesi verilmemiş"
+      },
+      "reviews": [
+        "Samsung tabletimde yazıyor ama gecikme var.",
+        "Not almak için aldım ama avuç içi algılama çalışmıyor.",
+        "Ucuz olduğu için aldım, basit işler için yeterli.",
+        "S10 FE Plus ile tam uyumlu değil gibi, bazen dokunmatik şaşırıyor.",
+        "Çizim için iyi değil.",
+        "Ürün açıklamasında uyumlu yazıyor ama hangi modeller olduğu net değil.",
+        "Kalem çalışıyor ama orijinal S Pen gibi değil.",
+        "Fiyatı uygun ama beklentiyi düşük tutmak lazım.",
+        "İade etmek istedim ama ambalaj şartı sorun oldu.",
+        "Ders notu için alacaksanız model uyumluluğunu kontrol edin."
+      ],
+      "known_hidden_risks": [
+        "Evrensel uyum ifadesi var ama net model listesi verilmemiş.",
+        "Samsung Tab S10 FE Plus gibi belirli cihazlarla tam uyum garanti edilmiyor.",
+        "Palm rejection ve basınç hassasiyeti belirsiz veya yok.",
+        "Ambalaj açıldıktan sonra iade süreci zor olabilir."
+      ],
+      "good_for": [
+        "basit dokunmatik kullanım",
+        "düşük bütçeli kullanıcı",
+        "ara sıra not alma"
+      ],
+      "not_good_for": [
+        "Samsung Tab S10 FE Plus için tam uyum isteyen kullanıcı",
+        "profesyonel çizim",
+        "palm rejection isteyen öğrenci"
+      ],
+      "demo_expected_output": {
+        "regret_risk_level": "YUKSEK",
+        "regret_score_expected": 82,
+        "decision_expected": "ALMA",
+        "main_reason": "Ürün ucuz ancak cihaz uyumluluğu belirsiz ve kullanıcı yorumları not alma deneyiminin zayıf olabileceğini gösteriyor."
+      },
+      "alternatives": [
+        "tablet_pen_002"
+      ]
+    },
+    {
+      "id": "tablet_pen_002",
+      "category": "tablet_accessory",
+      "title": "Samsung S Pen Creator Edition",
+      "brand": "Samsung",
+      "model": "S Pen Creator Edition",
+      "model_codes": [
+        "EJ-P5600",
+        "S-PEN-CREATOR"
+      ],
+      "price_try": 2199,
+      "market_average_price_try": 2299,
+      "seller": {
+        "name": "Samsung Yetkili Satıcı",
+        "rating": 4.8,
+        "return_policy": "14 gün iade",
+        "warranty_type": "Resmi distribütör garantili"
+      },
+      "description": "Samsung S Pen Creator Edition, desteklenen Samsung Galaxy tabletlerde hassas çizim ve not alma deneyimi sunar. Düşük gecikme, hassas uç ve gelişmiş yazım deneyimi için tasarlanmıştır. Satın almadan önce cihaz uyumluluk listesi kontrol edilmelidir.",
+      "technical_specs": {
+        "connection": "Samsung S Pen teknolojisi",
+        "pressure_sensitivity": "Var",
+        "palm_rejection": "Desteklenen cihazlarda var",
+        "compatible_devices": "Seçili Samsung Galaxy Tab modelleri",
+        "specific_compatibility": "Model uyumluluğu kontrol edilmeli"
+      },
+      "reviews": [
+        "Samsung tabletimde not almak için çok iyi.",
+        "Gecikme düşük, yazı hissi başarılı.",
+        "Fiyatı yüksek ama orijinal ürün olduğu belli.",
+        "Ders notu için çok rahat.",
+        "Cihaz uyumluluğunu kontrol ederek aldım, sorunsuz çalıştı.",
+        "Çizim için de başarılı.",
+        "Satıcı güvenilir, hızlı gönderdi.",
+        "Ucuz muadillerden çok daha iyi.",
+        "Uzun süreli kullanım için mantıklı.",
+        "Fiyat dışında ciddi eksi görmedim."
+      ],
+      "known_hidden_risks": [
+        "Fiyatı muadil ürünlere göre yüksek.",
+        "Tüm Samsung tabletlerle çalışmayabilir; model uyumluluğu kontrol edilmelidir."
+      ],
+      "good_for": [
+        "ders notu alma",
+        "Samsung tablet kullanıcıları",
+        "çizim",
+        "düşük gecikme isteyen kullanıcı"
+      ],
+      "not_good_for": [
+        "çok düşük bütçeli kullanıcı",
+        "uyumluluğunu kontrol etmek istemeyen kullanıcı"
+      ],
+      "demo_expected_output": {
+        "regret_risk_level": "DUSUK",
+        "regret_score_expected": 26,
+        "decision_expected": "ALINABILIR",
+        "main_reason": "Fiyat yüksek olsa da ürünün kalite ve uyumluluk açıklaması daha güvenilir."
+      },
+      "alternatives": [
+        "tablet_pen_001"
+      ]
+    },
+    {
+      "id": "charger_001",
+      "category": "phone_accessory",
+      "title": "TurboCharge 45W Type-C Hızlı Şarj Adaptörü",
+      "brand": "TurboCharge",
+      "model": "TC-45W",
+      "model_codes": [
+        "TC45W-PD",
+        "TCH-45-C"
+      ],
+      "price_try": 399,
+      "market_average_price_try": 799,
+      "seller": {
+        "name": "MobilAksesuar",
+        "rating": 3.9,
+        "return_policy": "14 gün iade",
+        "warranty_type": "Satıcı garantili"
+      },
+      "description": "TurboCharge 45W Type-C hızlı şarj adaptörü, birçok telefon ve tablet ile uyumludur. PD destekli cihazlarda hızlı şarj sağlar. Muadil üründür. Kablo dahil değildir.",
+      "technical_specs": {
+        "power": "45W",
+        "port": "USB-C",
+        "pd_support": "Var olarak belirtilmiş",
+        "pps_support": "Belirtilmemiş",
+        "cable_included": "Hayır",
+        "original_product": "Hayır / muadil"
+      },
+      "reviews": [
+        "Fiyatı ucuz ama telefonumda süper hızlı şarj göstermedi.",
+        "Kablo çıkmıyor, ayrıca almak gerekiyor.",
+        "Bir süre sonra ısınmaya başladı.",
+        "Muadil olduğunu açıklamada sonradan fark ettim.",
+        "Samsung cihazımda 45W gibi çalışmadı.",
+        "Basit kullanım için iyi ama orijinal değil.",
+        "Satıcı hızlı gönderdi.",
+        "PPS desteği yoksa bazı cihazlarda tam hızlı şarj olmuyor.",
+        "Ucuz ama kalite hissi zayıf.",
+        "Yedek adaptör olarak kullanılabilir."
+      ],
+      "known_hidden_risks": [
+        "Muadil ürün olduğu için orijinal aksesuar performansı beklenmemelidir.",
+        "PPS desteği belirtilmemiş; bazı Samsung cihazlarda tam hızlı şarj çalışmayabilir.",
+        "Kablo dahil değildir; toplam maliyet göründüğünden yüksek olabilir.",
+        "Satıcı garantili ürünlerde uzun vadeli garanti deneyimi belirsiz olabilir."
+      ],
+      "good_for": [
+        "yedek adaptör",
+        "düşük bütçeli kullanıcı",
+        "temel şarj ihtiyacı"
+      ],
+      "not_good_for": [
+        "orijinal aksesuar isteyen kullanıcı",
+        "Samsung süper hızlı şarj bekleyen kullanıcı",
+        "uzun süreli güvenli kullanım hassasiyeti olan kullanıcı"
+      ],
+      "demo_expected_output": {
+        "regret_risk_level": "YUKSEK",
+        "regret_score_expected": 74,
+        "decision_expected": "TEKRAR_DUSUN",
+        "main_reason": "Ürün ucuz ama muadil olması, PPS bilgisinin eksikliği ve kablo dahil olmaması satın alma sonrası pişmanlık yaratabilir."
+      },
+      "alternatives": [
+        "charger_002"
+      ]
+    },
+    {
+      "id": "charger_002",
+      "category": "phone_accessory",
+      "title": "Samsung 45W USB-C Süper Hızlı Şarj Adaptörü",
+      "brand": "Samsung",
+      "model": "EP-T4510",
+      "model_codes": [
+        "EP-T4510",
+        "Samsung 45W PD PPS"
+      ],
+      "price_try": 1099,
+      "market_average_price_try": 1199,
+      "seller": {
+        "name": "Samsung Yetkili Satıcı",
+        "rating": 4.8,
+        "return_policy": "14 gün iade",
+        "warranty_type": "Resmi distribütör garantili"
+      },
+      "description": "Samsung 45W USB-C Süper Hızlı Şarj Adaptörü, PD ve PPS destekli uyumlu Samsung cihazlarda hızlı ve güvenli şarj sağlar. Resmi distribütör garantilidir. Kablo paket içeriğine göre değişebilir.",
+      "technical_specs": {
+        "power": "45W",
+        "port": "USB-C",
+        "pd_support": "Var",
+        "pps_support": "Var",
+        "cable_included": "Paket içeriğine göre değişebilir",
+        "original_product": "Evet"
+      },
+      "reviews": [
+        "Samsung telefonumda süper hızlı şarj çalışıyor.",
+        "Orijinal ürün, güven veriyor.",
+        "Fiyatı yüksek ama cihazı riske atmamak için aldım.",
+        "Isınma normal seviyede.",
+        "Kargo hızlıydı.",
+        "PPS desteği olduğu için tam uyumlu.",
+        "Kablo içeriğine dikkat etmek gerekiyor.",
+        "Uzun vadede daha güvenli hissettiriyor.",
+        "Muadillere göre pahalı.",
+        "Şarj hızı başarılı."
+      ],
+      "known_hidden_risks": [
+        "Kablo paket içeriğine göre değişebilir; kullanıcı satın almadan önce kutu içeriğini kontrol etmelidir.",
+        "Muadil ürünlere göre fiyatı yüksektir."
+      ],
+      "good_for": [
+        "Samsung cihaz kullanıcıları",
+        "güvenli hızlı şarj isteyen kullanıcı",
+        "orijinal aksesuar isteyen kullanıcı"
+      ],
+      "not_good_for": [
+        "çok düşük bütçeli kullanıcı",
+        "kablo dahil ürün arayan kullanıcı"
+      ],
+      "demo_expected_output": {
+        "regret_risk_level": "DUSUK",
+        "regret_score_expected": 22,
+        "decision_expected": "ALINABILIR",
+        "main_reason": "Ürün daha pahalı ama orijinal, PPS destekli ve uyumluluk riski düşük."
+      },
+      "alternatives": [
+        "charger_001"
+      ]
+    },
+    {
+      "id": "earbuds_001",
+      "category": "earbuds",
+      "title": "SoundMini Air Lite Bluetooth Kulaklık",
+      "brand": "SoundMini",
+      "model": "Air Lite",
+      "model_codes": [
+        "SM-AIR-LITE",
+        "SMA-LT-BT"
+      ],
+      "price_try": 699,
+      "market_average_price_try": 899,
+      "seller": {
+        "name": "UygunTekno",
+        "rating": 4.0,
+        "return_policy": "Hijyen nedeniyle iade ambalaj açılmamışsa kabul edilir",
+        "warranty_type": "Satıcı garantili"
+      },
+      "description": "SoundMini Air Lite, Bluetooth 5.3 bağlantı, oyun modu, dokunmatik kontrol ve uzun pil ömrü sunan kompakt kablosuz kulaklıktır. Gürültü azaltma özelliği çevresel sesleri azaltmaya yardımcı olur.",
+      "technical_specs": {
+        "bluetooth": "5.3",
+        "battery_life": "6 saate kadar",
+        "anc": "Yok / çevresel gürültü azaltma",
+        "microphone": "Var",
+        "water_resistance": "Belirtilmemiş",
+        "return_restriction": "Hijyen ürünü olduğu için ambalaj açılırsa iade zorlaşabilir"
+      },
+      "reviews": [
+        "Ses fena değil ama mikrofon kalitesi kötü.",
+        "Ders ve toplantı için aldım, karşı tarafa sesim boğuk gidiyor.",
+        "Pil açıklamada yazdığı kadar gitmiyor.",
+        "Müzik için idare eder.",
+        "Oyun modunda gecikme yine hissediliyor.",
+        "Kutusu küçük ve hafif.",
+        "İade etmek istedim ama hijyen ürünü olduğu için süreç zorlaştı.",
+        "Fiyatına göre normal.",
+        "Telefonla konuşma için önermem.",
+        "Bağlantı bazen kopuyor."
+      ],
+      "known_hidden_risks": [
+        "Gürültü azaltma ifadesi ANC anlamına gelmeyebilir.",
+        "Mikrofon kalitesi ders/toplantı kullanımı için yetersiz olabilir.",
+        "Hijyen ürünü olduğu için ambalaj açıldıktan sonra iade süreci zor olabilir.",
+        "Pil ömrü gerçek kullanımda açıklamadan düşük olabilir."
+      ],
+      "good_for": [
+        "temel müzik dinleme",
+        "düşük bütçe",
+        "yedek kulaklık"
+      ],
+      "not_good_for": [
+        "online ders",
+        "toplantı",
+        "iyi mikrofon isteyen kullanıcı",
+        "aktif gürültü engelleme isteyen kullanıcı"
+      ],
+      "demo_expected_output": {
+        "regret_risk_level": "YUKSEK",
+        "regret_score_expected": 76,
+        "decision_expected": "ALTERNATIF_BAK",
+        "main_reason": "Ürün ucuz ama kullanıcının ders/toplantı ihtiyacı varsa mikrofon ve iade süreci ciddi risk oluşturuyor."
+      },
+      "alternatives": []
+    }
+  ]
+}
